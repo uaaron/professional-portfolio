@@ -11,23 +11,15 @@ I work as a Business Analyst in the tech industry, where I sit between technical
 - Documentation
 - Analytical Problem Solving
 
-## Career Goals
+## Where I'm Going
 
-My goal is to grow from a Business Analyst into a role where I build and analyze data directly, specifically as a Data Engineer. 
+My goal is to grow from a Business Analyst into a role where I analyze data directly, specifically as a Data Engineer. My most immediate step toward that goal is completing my Data Science degree at Oregon State University and becoming proficient in Python.
 
-Short-term
-- Build a strong foundation in programming, statistics, and databases through my coursework
-- Develop hands-on skills in Python, SQL, and data wrangling
-- Complete projects that I can display on this site
+In the short term, I am focused on building a strong foundation in programming, statistics, and databases through my coursework. I want to develop hands-on skills in Python, SQL, and complete projects that I can display on this site. My C++ coursework has already given me a head start, since working through programming logic, and debugging will make learning Python easier.
 
-Mid-term
-- Transition into a data-focused role, using my Business Analyst background as a bridge
-- Gain experience with cloud data tools and building reliable, scalable data pipelines
+In the mid-term, I plan to transition into a data-focused role, using my Business Analyst background as a bridge. In my current role, I work with stakeholders to gather requirements, and turn business questions into analysis. Becoming proficient in Python would let me handle more of the technical side of that work myself. I also want to gain experience with cloud data tools and building reliable, scalable data pipelines. 
 
-Long-term
-- Work as a Data Engineer building data infrastructure, or as a Biostatistician contributing to research that improves health outcomes
-- Consider a graduate degree in Biostatistics or a related field to deepen my statistical expertise
-- Keep learning and stay current as tools and methods in data science evolve
+In the long term, I want to work as a Data Engineer building data infrastructure, or as a Biostatistician contributing to research that improves health outcomes. I am also considering a graduate degree in Biostatistics or a related field to deepen my statistical expertise. Whichever path I take, I plan to keep learning and stay current as tools and methods in data science evolve.
 
 # Projects
 Coming Soon
